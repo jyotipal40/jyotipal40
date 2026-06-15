@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Jyotipal</h1>
 
-<!--
-**jyotipal40/jyotipal40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+IT Undergraduate | Passionate About AI/ML, Software, IoT & Emerging Technologies | Building Practical Projects
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🎓 B.Tech Information Technology student.
+- 💡 Passionate about Software Development, AI/ML, IoT, and Emerging Technologies.
+- 🤖 Developed practical solutions across Cloud Computing, IoT, automation, and digital systems. 
+- 🔍 Currently developing a Student Management System using Python.
+- 🌐 Experienced with Python, Web Development, Git/GitHub, and AI fundamentals.
+- 🛠️ Built IoT systems using ESP8266 and Blynk for remote monitoring and automation.
+- 🌱 Continuously learning Full-Stack Development, Machine Learning and modern software engineering practices.
+- 💬 Open to discussions on Python, Machine Learning, Web Development, IoT, and Tech Projects.
+
+---
+
+### 🛠️ Tech Stack
+
+Python • C • C++ • JavaScript • HTML • CSS • Git • GitHub • Jupyter Notebook
+
+---
+
+### 🚀 Featured Projects
+
+- AI based text summariser using Llama.cpp
+- IoT systems using ESP8266 and Blynk for remote monitoring and automation
+- Student Management System using Python
+
+---
+
+### 📫 Connect With Me
+
+LinkedIn: www.linkedin.com/in/jyotipal-mahanta-6551a3331
+Email: jyotipalmahanta40@gmail.com
